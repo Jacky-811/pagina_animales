@@ -19,12 +19,12 @@ Tienen cráneo.
 | Merluza | *Merluccius merluccius* | 27 |
 
 ### Aves
-Aves es una **clase** de animales vertebrados _homeotermos_ con los miembros anteriores transformados en ~~alas~~, el cuerpo cubierto de *plumas* y un **_pico_** córneo sin dientes.
+Aves es una **clase** de animales vertebrados _homeotermos_ con los miembros anteriores transformados en ~~alas~~, el cuerpo cubierto de *plumas* y un <u>**pico**</u> córneo sin dientes.
 
 ### Anfibios
 1. Metamorfosis:
 2. Piel húmeda y desnuda:
-3. Respiración:** branquias y los adultos suelen usar pulmones  y la piel.
+3. Respiración: branquias y los adultos suelen usar pulmones  y la piel.
 4. Reproducción: Son ovíparos.
 5. Sangre fría (ectotermos).
 
