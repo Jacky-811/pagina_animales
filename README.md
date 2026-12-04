@@ -8,7 +8,7 @@ Tienen cráneo.
 ![Mono bebe](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbnS0rd29mP1uObQunev6RzesGUzdY5NaabtCqtLiVqg&s=10)
 
 ### Reptiles
-> ![Visita el zoo de Barcelona](https://zoobarcelona.cat/)
+> [Visita el zoo de Barcelona](https://zoobarcelona.cat/)
 
 ### Peces
 
