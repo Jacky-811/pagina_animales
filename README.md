@@ -5,10 +5,10 @@ Tienen cráneo.
 
 ### Mamíferos
 
-![Mono bebe](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcEME9M9cSy9FvfHvcx2gMPkp1H5Dj4YaKufPRsAyon8Tf&s=10)
+![Mono bebe](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbnS0rd29mP1uObQunev6RzesGUzdY5NaabtCqtLiVqg&s=10)
 
 ### Reptiles
-![Visita el zoo de Barcelona](https://zoobarcelona.cat/)
+> ![Visita el zoo de Barcelona](https://zoobarcelona.cat/)
 
 ### Peces
 
